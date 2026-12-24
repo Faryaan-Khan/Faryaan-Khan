@@ -19,5 +19,6 @@ The first numbered version. It brings the page up to date with my current projec
 - Nasi Lemak Index now covers 130 million price records, with forecasts and a live app.
 - Resume / Job Matcher uses the visitor's own OpenAI key for suggestions and cover letters.
 - Anime Auction Draft now has ranked online matches.
+- DodoFare and Banjir Alert Kedah replace MazeNavigator and Momentum Plus in the pinned projects.
 
 [1.0.0]: https://github.com/Faryaan-Khan/Faryaan-Khan/releases/tag/v1.0.0
